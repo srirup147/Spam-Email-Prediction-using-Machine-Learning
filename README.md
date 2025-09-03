@@ -1,4 +1,4 @@
-#Spam Email Detection using Machine Learning
+Spam Email Detection using Machine Learning
 
 This project implements a supervised machine learning model to detect spam emails based on text features. The model is trained on a labeled dataset of spam and non-spam (ham) emails and achieves over **97% accuracy** on test data.
 
@@ -25,7 +25,7 @@ Spam-Email-Prediction
 ├── README.md # Project documentation
 
 
-## 🧪 How It Works
+##  How It Works
 
 ### 1. Data Preprocessing
 - Load dataset (emails labeled as spam or ham)
